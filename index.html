@@ -12,4 +12,47 @@
 <section class="detail" id="reciclarte"><div class="wrap"><div class="index">PROJETO / 05 — EM DESENVOLVIMENTO</div><h2 class="detail-title">Reciclarte.</h2><div class="detail-intro"><p>Uma proposta socioambiental que aproxima resíduos têxteis, aprendizagem, expressão artística e geração de oportunidades para mulheres e comunidades.</p><p>O case visual completo será incorporado quando os materiais finais estiverem disponíveis.</p></div></div></section>
 <section class="about" id="sobre"><div class="wrap about-grid"><div><div class="index">02 / SOBRE MIM</div><h2>Muito além de criar, é preciso <em>conectar.</em></h2><p>Encontrei na comunicação um espaço para conectar criatividade, estratégia e impacto social. Gosto de participar dos processos, contribuir com ideias, questionar caminhos e transformar demandas em projetos que façam sentido.</p><p>Minha trajetória ainda tem muito para construir — e é justamente isso que mantém meu olhar em movimento.</p><div class="skills"><span>Direção criativa</span><span>Planejamento de comunicação</span><span>Identidade visual</span><span>Social media</span><span>Campanhas</span><span>Produção de conteúdo</span></div></div><div class="about-image"><img loading="lazy" src="assets/portrait.webp" alt="João Pessoa, profissional de publicidade e direção criativa"></div></div></section>
 <section class="section" id="formacao"><div class="wrap"><div class="index">03 / FORMAÇÃO & REPERTÓRIO</div><h2 class="big-title">Criatividade também<br><em>se aprende.</em></h2><div class="education" style="margin-top:60px"><div><div class="meta">FORMAÇÃO ACADÊMICA</div><div class="entry"><h3>Publicidade e Propaganda</h3><p>Universidade Vila Velha (UVV)<br>Graduando · Em fase de conclusão</p></div></div><div><div class="meta">CURSOS COMPLEMENTARES</div><div class="entry"><h3>Introdução à Gestão de Projetos</h3><p>TCE</p></div><div class="entry"><h3>Mídias Criativas com IA</h3><p>Senac</p></div></div></div></div></section>
-<section class="contact" id="contato"><div class="wrap"><div class="index">04 / VAMOS CONVERSAR?</div><h2>Uma boa ideia<br>começa com <em>um oi.</em></h2><p>Tem um projeto, uma oportunidade ou quer trocar ideias?</p><a class="pill" target="_blank" rel="noopener noreferrer" href="https://wa.me/5527996962138?text=Ol%C3%A1!%20Tudo%20bem%3F%20%F0%9F%91%8B%0A%0AGostaria%20de%20conversar%20sobre%20um%20projeto%20e%20conhecer%20melhor%20seu%20trabalho%20em%20dire%C3%A7%C3%A3o%20criativa%2C%20comunica%C3%A7%C3%A3o%20e%20solu%C3%A7%C3%B5es%20visuais.%0A%0APodemos%20conversar%3F">Me chama no WhatsApp ↗</a></div></section></main><footer class="footer"><div class="wrap footer-inner"><a href="#inicio" class="brand">JP<sup>®</sup></a><div class="footerlinks"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/jo%C3%A3o-vitor-pessoa-a84508379">LinkedIn ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/_.joa.o">Instagram ↗</a><a href="#inicio">Voltar ao topo ↑</a></div><small>João Pessoa © 2026 · Feito com intenção.</small></div></footer><script>document.querySelectorAll('[data-target]').forEach(b=>b.addEventListener('click',()=>{const el=document.getElementById(b.dataset.target);const img=el.querySelector('img');el.scrollBy({left:Number(b.dataset.direction)*(img.getBoundingClientRect().width+18),behavior:'smooth'})}));</script></body></html>
+<section class="contact" id="contato"><div class="wrap"><div class="index">04 / VAMOS CONVERSAR?</div><h2>Uma boa ideia<br>começa com <em>um oi.</em></h2><p>Tem um projeto, uma oportunidade ou quer trocar ideias?</p><a class="pill" target="_blank" rel="noopener noreferrer" href="https://wa.me/5527996962138?text=Ol%C3%A1!%20Tudo%20bem%3F%20%F0%9F%91%8B%0A%0AGostaria%20de%20conversar%20sobre%20um%20projeto%20e%20conhecer%20melhor%20seu%20trabalho%20em%20dire%C3%A7%C3%A3o%20criativa%2C%20comunica%C3%A7%C3%A3o%20e%20solu%C3%A7%C3%B5es%20visuais.%0A%0APodemos%20conversar%3F">Me chama no WhatsApp ↗</a></div></section></main><footer class="footer"><div class="wrap footer-inner"><a href="#inicio" class="brand">JP<sup>®</sup></a><div class="footerlinks"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/jo%C3%A3o-vitor-pessoa-a84508379">LinkedIn ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/_.joa.o">Instagram ↗</a><a href="#inicio">Voltar ao topo ↑</a></div><small>João Pessoa © 2026 · Feito com intenção.</small></div></footer><script>
+// As sequências são gerenciadas em conteudo/carrosseis.json.
+// Se o arquivo não estiver disponível, as imagens originais continuam aparecendo.
+async function carregarCarrosseis() {
+  const galerias = [
+    { id: 'gallery-care', chave: 'acacci_cuidado' },
+    { id: 'gallery-solid', chave: 'acacci_solidariedade' }
+  ];
+  try {
+    const resposta = await fetch('conteudo/carrosseis.json', { cache: 'no-cache' });
+    if (!resposta.ok) throw new Error('Não foi possível carregar o JSON');
+    const dados = await resposta.json();
+    for (const { id, chave } of galerias) {
+      const galeria = document.getElementById(id);
+      const ordem = dados[chave];
+      if (!galeria || !Array.isArray(ordem) || !ordem.length) continue;
+      const imagens = Array.from(galeria.querySelectorAll('img'));
+      const porArquivo = new Map(imagens.map(img => [img.getAttribute('src'), img]));
+      const unicos = new Set(ordem);
+      // Aceita somente os arquivos já presentes no carrossel, sem repetições.
+      if (unicos.size !== imagens.length || ordem.length !== imagens.length ||
+          !ordem.every(caminho => porArquivo.has(caminho))) {
+        console.warn('Ordem inválida no JSON para:', chave);
+        continue;
+      }
+      galeria.replaceChildren(...ordem.map(caminho => porArquivo.get(caminho)));
+    }
+  } catch (erro) {
+    console.warn('Usando a ordem original dos carrosséis:', erro);
+  }
+}
+carregarCarrosseis();
+document.querySelectorAll('[data-target]').forEach(botao => {
+  botao.addEventListener('click', () => {
+    const galeria = document.getElementById(botao.dataset.target);
+    const primeiraImagem = galeria?.querySelector('img');
+    if (!primeiraImagem) return;
+    galeria.scrollBy({
+      left: Number(botao.dataset.direction) * (primeiraImagem.getBoundingClientRect().width + 18),
+      behavior: 'smooth'
+    });
+  });
+});
+</script></body></html>
