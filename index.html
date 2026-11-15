@@ -284,6 +284,31 @@ body{background:var(--paper)}
   }
   .hero-photo .star{display:none!important}
 }
+
+/* APÓLO — ajuste simples: foto menor e sem etiqueta no celular */
+@media screen and (max-width:800px){
+  .hero-photo{
+    width:min(52%,205px)!important;
+    max-width:205px!important;
+    margin:4px auto 0!important;
+    display:block!important;
+    transform:rotate(2deg)!important;
+  }
+  .hero-photo img{
+    width:100%!important;
+    height:auto!important;
+    max-height:none!important;
+    aspect-ratio:4/5!important;
+    object-fit:cover!important;
+    object-position:center top!important;
+  }
+  .hero-photo:before{inset:-9px -9px 9px 9px!important;height:auto!important}
+  .hero-photo .hero-tag,.hero-photo .star{display:none!important}
+  .hero-inner{gap:22px!important;padding-bottom:42px!important}
+}
+@media screen and (max-width:380px){
+  .hero-photo{width:min(50%,175px)!important;max-width:175px!important;margin:4px auto 0!important}
+}
 </style></head><body><a class="skip" href="#projetos">Pular para projetos</a><header class="top"><nav class="wrap nav" aria-label="Navegação principal"><a class="brand" href="#inicio">JP<sup>®</sup></a><div class="navlinks"><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#formacao">Repertório</a><a href="#contato">Contato ↗</a></div></nav></header>
 <main><section class="hero" id="inicio"><div class="hero-grain" aria-hidden="true"></div><div class="hero-apolo" aria-hidden="true"><img src="assets/apolo-ideia.png" alt=""></div><div class="wrap hero-inner"><div><div class="eyebrow">João Pessoa / Publicidade · Direção Criativa · Comunicação</div><h1>Ideias<br>que <em>ganham</em><br>forma.</h1><p class="hero-desc">Criatividade, estratégia e sensibilidade para transformar ideias em projetos que fazem sentido.</p><a class="pill" href="#projetos">Explorar projetos <span>↗</span></a></div><div class="hero-photo"><img src="assets/portrait.webp" alt="Retrato de João Pessoa com camisa xadrez vermelha e preta"><span class="hero-tag">CRIATIVIDADE EM MOVIMENTO</span><span class="star" aria-hidden="true">✳</span></div></div></section>
 <div class="ticker" aria-hidden="true"><span>PUBLICIDADE ✳ DIREÇÃO CRIATIVA ✳ COMUNICAÇÃO ✳ IDEIAS QUE GANHAM FORMA ✳ PUBLICIDADE ✳ DIREÇÃO CRIATIVA ✳ COMUNICAÇÃO ✳&nbsp;</span><span>PUBLICIDADE ✳ DIREÇÃO CRIATIVA ✳ COMUNICAÇÃO ✳ IDEIAS QUE GANHAM FORMA ✳ PUBLICIDADE ✳ DIREÇÃO CRIATIVA ✳ COMUNICAÇÃO ✳&nbsp;</span></div>
