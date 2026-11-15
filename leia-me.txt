@@ -1,0 +1,22 @@
+PORTFÓLIO JOÃO PESSOA — VERSÃO 1.0
+
+COMO PUBLICAR NA NETLIFY:
+1. Extraia o arquivo ZIP.
+2. Acesse https://app.netlify.com/drop
+3. Arraste a pasta 'portfolio-joao' inteira para a área de upload.
+4. Aguarde o endereço público gerado.
+
+O site é estático: não precisa de instalação, servidor ou banco de dados.
+Abra index.html no navegador para uma prévia local.
+
+CONTEÚDO:
+- 2 carrosséis ACACCI na ordem original (8 e 6 páginas)
+- Vídeo Semana Lixo Zero convertido para reprodução web
+- Redesign Festival (antes + 3 peças finais)
+- Case do site Heberth Bonella
+- Reciclarte como projeto em desenvolvimento, sem inventar imagens
+- Formação, competências e contatos
+
+OBSERVAÇÕES:
+Verifique permissões para divulgar imagens de crianças e outras pessoas nos trabalhos institucionais. O site utiliza as imagens fornecidas para o portfólio.
+A autoria dos dois carrosséis não foi especificada por etapa; por isso o site não atribui funções específicas a João nesses trabalhos.
