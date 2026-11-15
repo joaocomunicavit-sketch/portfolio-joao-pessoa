@@ -204,6 +204,50 @@ body{background:var(--paper)}
   .hero-photo .star{display:none!important}
   .hero-inner{padding-bottom:38px}
 }
+
+/* APÓLO V9 — etiqueta no fluxo normal, SEM sobreposição no retrato */
+@media screen and (max-width:800px){
+  .hero-photo{
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:center!important;
+    width:min(43%,178px)!important;
+    margin:0 auto 0!important;
+    overflow:visible!important;
+  }
+  .hero-photo img{flex:none;width:100%;height:175px;max-height:25svh;object-fit:cover}
+  .hero-photo:before{
+    top:-9px!important;bottom:auto!important;
+    left:9px!important;right:-9px!important;
+    height:min(175px,25svh)!important;
+  }
+  .hero-photo .hero-tag{
+    position:relative!important;
+    inset:auto!important;
+    top:auto!important;right:auto!important;bottom:auto!important;left:auto!important;
+    display:block!important;
+    flex:none!important;
+    align-self:center!important;
+    width:max-content!important;
+    max-width:calc(100vw - 40px)!important;
+    margin:17px 0 0!important;
+    padding:7px 10px!important;
+    white-space:nowrap!important;
+    font-size:8px!important;
+    line-height:1.2!important;
+    letter-spacing:.025em!important;
+    text-align:center!important;
+    transform:rotate(-3deg)!important;
+    z-index:3!important;
+  }
+  .hero-photo .star{display:none!important}
+  .hero-inner{padding-bottom:36px}
+}
+@media screen and (max-width:380px){
+  .hero-photo{width:min(46%,165px)!important}
+  .hero-photo img{height:160px}
+  .hero-photo:before{height:min(160px,25svh)!important}
+}
 </style></head><body><a class="skip" href="#projetos">Pular para projetos</a><header class="top"><nav class="wrap nav" aria-label="Navegação principal"><a class="brand" href="#inicio">JP<sup>®</sup></a><div class="navlinks"><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#formacao">Repertório</a><a href="#contato">Contato ↗</a></div></nav></header>
 <main><section class="hero" id="inicio"><div class="hero-grain" aria-hidden="true"></div><div class="hero-apolo" aria-hidden="true"><img src="assets/apolo-ideia.png" alt=""></div><div class="wrap hero-inner"><div><div class="eyebrow">João Pessoa / Publicidade · Direção Criativa · Comunicação</div><h1>Ideias<br>que <em>ganham</em><br>forma.</h1><p class="hero-desc">Criatividade, estratégia e sensibilidade para transformar ideias em projetos que fazem sentido.</p><a class="pill" href="#projetos">Explorar projetos <span>↗</span></a></div><div class="hero-photo"><img src="assets/portrait.webp" alt="Retrato de João Pessoa com camisa xadrez vermelha e preta"><span class="hero-tag">CRIATIVIDADE EM MOVIMENTO</span><span class="star" aria-hidden="true">✳</span></div></div></section>
 <div class="ticker" aria-hidden="true"><span>PUBLICIDADE ✳ DIREÇÃO CRIATIVA ✳ COMUNICAÇÃO ✳ IDEIAS QUE GANHAM FORMA ✳ PUBLICIDADE ✳ DIREÇÃO CRIATIVA ✳ COMUNICAÇÃO ✳&nbsp;</span><span>PUBLICIDADE ✳ DIREÇÃO CRIATIVA ✳ COMUNICAÇÃO ✳ IDEIAS QUE GANHAM FORMA ✳ PUBLICIDADE ✳ DIREÇÃO CRIATIVA ✳ COMUNICAÇÃO ✳&nbsp;</span></div>
