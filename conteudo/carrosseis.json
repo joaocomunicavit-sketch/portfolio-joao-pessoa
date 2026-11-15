@@ -1,5 +1,21 @@
 
 {
-  "acacci_cuidado": [],
-  "acacci_solidariedade": []
+  "acacci_cuidado": [
+    "assets/care1.webp",
+    "assets/care2.webp",
+    "assets/care3.webp",
+    "assets/care4.webp",
+    "assets/care5.webp",
+    "assets/care6.webp",
+    "assets/care7.webp",
+    "assets/care8.webp"
+  ],
+  "acacci_solidariedade": [
+    "assets/solid1.webp",
+    "assets/solid2.webp",
+    "assets/solid3.webp",
+    "assets/solid4.webp",
+    "assets/solid5.webp",
+    "assets/solid6.webp"
+  ]
 }
