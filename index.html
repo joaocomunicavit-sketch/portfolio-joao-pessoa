@@ -263,6 +263,27 @@ body{background:var(--paper)}
   .hero-photo img{height:auto!important;max-height:none!important}
   .hero-photo .hero-tag{font-size:7px!important;right:-7px!important;top:-26px!important}
 }
+
+/* APÓLO V11 — correção definitiva do conflito de posicionamento do selo */
+@media screen and (max-width:800px){
+  .hero-photo .hero-tag{
+    inset: -18px -8px auto auto !important;
+    top:-18px!important;
+    right:-8px!important;
+    bottom:auto!important;
+    left:auto!important;
+    width:max-content!important;
+    max-width:none!important;
+    white-space:nowrap!important;
+    font-size:clamp(7px,1.8vw,10px)!important;
+    line-height:1!important;
+    padding:8px 10px!important;
+    text-align:center!important;
+    transform:rotate(5deg)!important;
+    z-index:5!important;
+  }
+  .hero-photo .star{display:none!important}
+}
 </style></head><body><a class="skip" href="#projetos">Pular para projetos</a><header class="top"><nav class="wrap nav" aria-label="Navegação principal"><a class="brand" href="#inicio">JP<sup>®</sup></a><div class="navlinks"><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#formacao">Repertório</a><a href="#contato">Contato ↗</a></div></nav></header>
 <main><section class="hero" id="inicio"><div class="hero-grain" aria-hidden="true"></div><div class="hero-apolo" aria-hidden="true"><img src="assets/apolo-ideia.png" alt=""></div><div class="wrap hero-inner"><div><div class="eyebrow">João Pessoa / Publicidade · Direção Criativa · Comunicação</div><h1>Ideias<br>que <em>ganham</em><br>forma.</h1><p class="hero-desc">Criatividade, estratégia e sensibilidade para transformar ideias em projetos que fazem sentido.</p><a class="pill" href="#projetos">Explorar projetos <span>↗</span></a></div><div class="hero-photo"><img src="assets/portrait.webp" alt="Retrato de João Pessoa com camisa xadrez vermelha e preta"><span class="hero-tag">CRIATIVIDADE EM MOVIMENTO</span><span class="star" aria-hidden="true">✳</span></div></div></section>
 <div class="ticker" aria-hidden="true"><span>PUBLICIDADE ✳ DIREÇÃO CRIATIVA ✳ COMUNICAÇÃO ✳ IDEIAS QUE GANHAM FORMA ✳ PUBLICIDADE ✳ DIREÇÃO CRIATIVA ✳ COMUNICAÇÃO ✳&nbsp;</span><span>PUBLICIDADE ✳ DIREÇÃO CRIATIVA ✳ COMUNICAÇÃO ✳ IDEIAS QUE GANHAM FORMA ✳ PUBLICIDADE ✳ DIREÇÃO CRIATIVA ✳ COMUNICAÇÃO ✳&nbsp;</span></div>
